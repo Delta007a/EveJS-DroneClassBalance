@@ -1,4 +1,6 @@
-# DroneClassBalance 0.2.9
+# DroneClassBalance 0.2.10
+
+Adds native EveJS 261130.2 compatibility.
 
 Adds verified EveJS 261126.2 support. Fitting simulation checks the client build and native login builder.
 
@@ -18,7 +20,7 @@ The maintainer confirmed the four updated mods work together in-game on EveJS 26
 
 ## Install and update
 
-Download `EveJS-DroneClassBalance-0.2.9.zip` from [Releases](https://github.com/Delta007a/EveJS-DroneClassBalance/releases/latest). Open Launcher **Mods > Add ZIP**, enable the mod and open **Configure**. Release ZIPs contain `loader.js.disabled` and start disabled. Configuration changes require a Game server restart; transient client features require a fresh client connection.
+Download `EveJS-DroneClassBalance-0.2.10.zip` from [Releases](https://github.com/Delta007a/EveJS-DroneClassBalance/releases/latest). Open Launcher **Mods > Add ZIP**, enable the mod and open **Configure**. Release ZIPs contain `loader.js.disabled` and start disabled. Configuration changes require a Game server restart; transient client features require a fresh client connection.
 
 The package contains no personal `settings.json`, `.env`, runtime database or client archive. Launcher carries forward package-local files declared by the settings schema. Back up personal configuration before updating or removing a mod. For legacy customized source installations, transfer settings to the documented JSON configuration before updating; source files are replaced by updates.
 
